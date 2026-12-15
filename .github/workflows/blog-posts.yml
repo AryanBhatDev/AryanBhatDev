@@ -1,0 +1,32 @@
+# Refills the "Latest writing" block in README.md from the Recto RSS feed.
+# Pattern: https://github.com/gautamkrishnar/blog-post-workflow
+name: Latest blog posts
+
+on:
+  schedule:
+    - cron: "17 2 * * *" # daily, 07:47 IST
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: blog-posts
+  cancel-in-progress: false
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write # commits README.md when the post list changes
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: gautamkrishnar/blog-post-workflow@7d88c6958c21b0d0032567cd37f0eb93f1afce8b # v1.9.8
+        with:
+          feed_list: "https://blogs.littlelift.tech/rss.xml"
+          max_post_count: "5"
+          template: "- [$title]($url) · $date $newline"
+          date_format: "UTC:dd mmm yyyy"
+          commit_message: "Update latest blog posts"
+          committer_username: "github-actions[bot]"
+          committer_email: "41898282+github-actions[bot]@users.noreply.github.com"
