@@ -20,11 +20,11 @@ My four products. Their source is private, so each one links to the live product
 
 ## Latest writing
 
-<!-- BLOG-POST-LIST:START -->- [AsyncLocalStorage follows the await](https://blogs.littlelift.tech/blog/asynclocalstorage-follows-the-await) · 05 Dec 2026 
-- [Graceful shutdown is draining, not exiting](https://blogs.littlelift.tech/blog/graceful-shutdown-is-draining-not-exiting) · 04 Dec 2026 
-- [An idempotency key turns a retry into a read](https://blogs.littlelift.tech/blog/an-idempotency-key-turns-a-retry-into-a-read) · 03 Dec 2026 
-- [A connection pool is a queue](https://blogs.littlelift.tech/blog/a-connection-pool-is-a-queue) · 02 Dec 2026 
-- [Backpressure is a return value](https://blogs.littlelift.tech/blog/backpressure-is-a-return-value) · 01 Dec 2026 
+<!-- BLOG-POST-LIST:START -->- [CORS Errors, Finally Explained](https://blogs.littlelift.tech/blog/cors-errors-explained) · 22 Dec 2026 
+- [What Happens When You Type a URL and Press Enter](https://blogs.littlelift.tech/blog/what-happens-when-you-type-a-url) · 22 Dec 2026 
+- [Why Does React Render So Much?](https://blogs.littlelift.tech/blog/why-react-re-renders) · 22 Dec 2026 
+- [Why Your await Loop Is Slow](https://blogs.littlelift.tech/blog/slow-await-loops) · 22 Dec 2026 
+- [Database Indexes, Explained With a Book](https://blogs.littlelift.tech/blog/database-indexes-explained) · 22 Dec 2026 
 <!-- BLOG-POST-LIST:END -->
 
 [Blog](https://blogs.littlelift.tech) · [X](https://x.com/AryanBhat_Dev) · [LinkedIn](https://www.linkedin.com/in/aryan-bhat-dev) · [Email](mailto:aryanbhat2official@gmail.com)
