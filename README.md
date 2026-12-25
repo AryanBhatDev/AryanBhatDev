@@ -9,13 +9,14 @@ Currently building an AI recruiting platform at AlignedLabs and Flowbit on the s
 
 ## Featured
 
-My four products. Their source is private, so each one links to the live product instead.
+My products and my blog.
 
 | Project | What it is |
 | --- | --- |
 | <img src="assets/featured/flowbit.webp" width="320" alt="Flowbit's home page: a Stripe trigger wired to an AI node and Slack."> | **Flowbit**: Workflow automation you can watch run. Draw a workflow of triggers, HTTP requests, AI and chat steps on a canvas, run it, and watch every node execute live.<br><br>[flowbit.littlelift.tech](https://flowbit.littlelift.tech) · Source private, case study on the portfolio |
-| <img src="assets/featured/quiver.webp" width="320" alt="Quiver's home page: a bell icon in the editor next to its motion dials."> | **Quiver**: Animated icons for React. Original animated SVG icons, each with one motion of its own: tune it with live dials, then add it with one command or copy a React file that depends only on Motion.<br><br>[quiver-svg.com](https://www.quiver-svg.com) · Source private, case study on the portfolio |
-| <img src="assets/featured/quillnote.webp" width="320" alt="quillnote's home page: the install command and a terminal running quill."> | **quillnote**: Notes for your terminal. A terminal notes tool with a full-screen view and scriptable commands; your notes stay in one JSON or SQLite file on your machine.<br><br>[quillnote.littlelift.tech](https://quillnote.littlelift.tech) · Source private, case study on the portfolio |
+| <img src="assets/featured/quiver.webp" width="320" alt="Quiver's home page: a bell icon in the editor next to its motion dials."> | **Quiver**: Animated icons for React. Original animated SVG icons, each with one motion of its own: tune it with live dials, then add it with one command or copy a React file that depends only on Motion.<br><br>[quiver-svg.com](https://www.quiver-svg.com) · [Source](https://github.com/AryanBhatDev/quiver-svg), case study on the portfolio |
+| <img src="assets/featured/quillnote.webp" width="320" alt="quillnote's home page: the install command and a terminal running quill."> | **quillnote**: Notes for your terminal. A terminal notes tool with a full-screen view and scriptable commands; your notes stay in one JSON or SQLite file on your machine.<br><br>[quillnote.littlelift.tech](https://quillnote.littlelift.tech) · [Source](https://github.com/AryanBhatDev/quillnote), case study on the portfolio |
+| <img src="assets/featured/blogrss.webp" width="320" alt="Rill's home page: the headline 'A feed reader for the blogs you follow', above the reader with a '3 new posts' pill."> | **Rill**: A reader for the blogs you follow. An RSS reader: subscribe to any blog's RSS, Atom or JSON feed, and read new posts as they arrive, each in its feed's colour.<br><br>[rss.littlelift.tech](https://rss.littlelift.tech) · [Source](https://github.com/AryanBhatDev/rill), case study on the portfolio |
 | <img src="assets/featured/recto.webp" width="320" alt="Recto's home page: an event-loop figure beside the latest essays."> | **Recto**: Notes on the machinery. A technical journal: short, dense essays on how JavaScript, React and Next.js work inside, one mechanism per essay.<br><br>[blogs.littlelift.tech](https://blogs.littlelift.tech) · Source private, case study on the portfolio |
 
 ## Latest writing
