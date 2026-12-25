@@ -5,7 +5,7 @@
 </picture>
 
 I'm a full-stack engineer in Mumbai. I build the whole product: the queue, the query, and the 120ms hover.
-Currently building analytics tools at AlignedLabs and Flowbit on the side.
+Currently building an AI recruiting platform at AlignedLabs and Flowbit on the side.
 
 ## Featured
 
